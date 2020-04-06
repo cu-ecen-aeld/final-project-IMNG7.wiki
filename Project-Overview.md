@@ -57,10 +57,10 @@ Some of the components used in this project will be implemeted to help in the pe
 The following are the important aspects of the course curriculum that would be leveraged for our project development.
 
 They are broadly divided into the following categories:
-## 1. Embedded System Custom Image Generation
-## 2. File operations
-## 3. Multithreading and Synchronisation
-## 4. Version Control
+# 1. Embedded System Custom Image Generation
+# 2. File operations
+# 3. Multithreading and Synchronisation
+# 4. Version Control
 
 
 ## Embedded System Custom Image Generation:
