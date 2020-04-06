@@ -22,4 +22,16 @@
 | TimeStamp | |  |  |  |  |  |  |  |  |  | *Baseline* |  |  |  | 
 
 
-*Link for Google Sheet schedule* : https://docs.google.com/spreadsheets/d/1MgjXEPUEizMD8zfmKkx3sHEwaQFe916a8KPVCIVpAyI/edit#gid=0
+*Link for Google Sheet schedule*: https://docs.google.com/spreadsheets/d/1MgjXEPUEizMD8zfmKkx3sHEwaQFe916a8KPVCIVpAyI/edit#gid=0
+
+*Definition of Done*
+| *Task* | *Status* | *Definition* |
+| *Raspberry Pi Initialisation* | | Experimentation with Raspberry Pi and understand the requirements for a yocto build on the board |
+| *Camera Interfacing* | | Camera works on raspberry pi. Data from the camera can be accessed.Camera should start working when device boots up |
+| *Yocto build with OpenCV* | | OpenCV library is compiled alongside with yocto image. |
+| *Local storage integration* | | Data acquired from camera is stored into a local data unit. |
+| *Mosquitto Package Integration* | | Mosquitto package can is build alongside with linux image. |
+| *Data Publishing* | | The camera module is publishing images and data analysis over MQTT |
+| *WiFi Integration* | | WiFi module ESP8266 integrated with beaglebone black and basic WiFi is tested |
+| *OpenCV Person Recognition* | | OpenCV code for identifying from third-party tested |
+| *LCD integration for Image Display* | | Images captured from camera can be displayed on LCD and images acquired over MQTT can be displayed |
