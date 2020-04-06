@@ -1,3 +1,5 @@
+*FINAL PROJECT SCHEDULE*
+
 | Task Description | 5-Apr | 6-Apr | 8-Apr | 10-Apr | 12-Apr | 15-April | 17-April | 19-April | 22-April | 24-April | 26-April | 27-April | 28-April | 29-April |	
 | *Abhijeet Dutt Srivastava* |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
 | Camera Interfacing | |  | *Baseline* |  |  |  |  |  |  |  |  |  |  |  |  
@@ -35,3 +37,10 @@
 | *WiFi Integration* | | WiFi module ESP8266 integrated with beaglebone black and basic WiFi is tested |
 | *OpenCV Person Recognition* | | OpenCV code for identifying from third-party tested |
 | *LCD integration for Image Display* | | Images captured from camera can be displayed on LCD and images acquired over MQTT can be displayed |
+| *Beagle Bone Initializing* | | The issue to be resolved over here is getting familiarized with the BeagleBone board and trying to get going with the board. The initiaization would involve steps like installing the essential components and doing the required configuration for getting started with the Yocto environment setup. |
+| *Yocto Build for BeagleBone Black* | | This issue resolving, involves the configuration of the BeagleBone Black for Yocto image setup. The basic linux image without any add-ons would be loaded on the BeagleBone board and the custom image booted up on it successfully to have a ready system. |
+| *Yocto Build with OpenCV* | | This issue resolves around adding the OpenCV module(libraries) in the BeagleBone image and booting up the system with the added capabilities. The added OpenCV capabilities could be tested with the desired OpenCV application that is developed. |
+| *Yocto Build with Mosquitto* | | This issue would be dealing with adding the Client-Server mechanism implemented via the Mosquitto. This would help us to test the implemented server/client feature later-on during the project development. |
+| *Data Subscribing* | | This stage would be dealing with subscribing the concerned data  over MQTT. |
+| *Storing Data from Client on primary storage* |  | During this stage of development the focus would be trying to store the acquired data to the central server successfully and do extensive testing for the same. The acquired data from the MQTT would be added to the primary storage for backup. | 
+| *Timestamping* | | This issue situation would be concerned with timestamping the concerned images appropriately for appropriate logging required for further data processing. |
