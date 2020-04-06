@@ -24,7 +24,7 @@
 | TimeStamp | |  |  |  |  |  |  |  |  |  | *Baseline* |  |  |  | 
 
 
-*Link for Google Sheet schedule*: https://docs.google.com/spreadsheets/d/1MgjXEPUEizMD8zfmKkx3sHEwaQFe916a8KPVCIVpAyI/edit#gid=0
+[[https://docs.google.com/spreadsheets/d/1MgjXEPUEizMD8zfmKkx3sHEwaQFe916a8KPVCIVpAyI/edit#gid=0][Click For Google Sheet Schedule]]
 
 *Definition of Done*
 | *Task* | *Status* | *Definition* |
