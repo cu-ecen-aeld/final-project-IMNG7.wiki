@@ -27,6 +27,19 @@ Publish/Subscribe Model
 The nodes will act as publisher and will be associated with a topic. The hub will act as a subscriber and will have the ability to subscribe from any topic at any point at which time the nodes will have to send any data in their respective local storage.
     
 # Hardware Platform
+2 - Beaglebone Black Rev C 
+2 - ESP8266 WiFi Modules for providing wireless connectivity to beaglebone black 
+1 - Raspberry Pi 3 Model B
+
+Linux on beaglebone black using Yocto
+https://beagleboard.org/p/30847/yocto-on-beaglebone-black-9ae649
+https://jumpnowtek.com/beaglebone/BeagleBone-Systems-with-Yocto.html
+
+Linux build on Raspberry Pi 3 Model B using Yocto 
+https://hub.mender.io/t/raspberry-pi-3-model-b-b/57
+https://jumpnowtek.com/rpi/Raspberry-Pi-Systems-with-Yocto.html
+
+Borrowed 3 Beaglebone Black Rev C development boards from department
 
 # Open Source Projects
 ### 1. OpenCV: (Open Source Computer Vision Library) 
