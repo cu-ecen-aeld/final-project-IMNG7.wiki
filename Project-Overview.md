@@ -1,10 +1,10 @@
 # Overview
 ## Motivation: 
-To build a custom linux distribution for a beagle bone black (Version) and Raspberry Pi (Version) and develop an application which makes use of features offered by an embedded OS. 
-To utilise new software which we have not used beforewhich are,
-
+To build a custom linux distribution for a beagle bone black (Version) and Raspberry Pi (Version) and develop an application which makes use of features offered by an embedded OS. We want to utilise new software which we have not used before which are:
 OpenCV library 
+Implementing a camera module
 MQTT mosquitto package
+
 
 ## Project Description and Goals
 Our project is a camera based surveillance system. 
