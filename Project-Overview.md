@@ -111,6 +111,7 @@ Remote interaction issues due to Covid-19
 
 # Project Goals and Motivation
 Our project is a camera based surveillance system. 
+
 ![](https://github.com/cu-ecen-5013/final-project-IMNG7/blob/master/Project%20Overview.jpeg)
 In this project we will have,
 
