@@ -57,6 +57,10 @@ Using the ESP8266 as a wifi module to support the MQTT protocol.
 # Shared material
 # Source Organization 
 # Team Members
+### 1. Abhijeet Dutt Srivastava
+### 2. Nitik Gupta
+### 3. Rakesh Kumar
+
 # Schedule Link
 # Student Issues
 # Project Goals and Motivation
