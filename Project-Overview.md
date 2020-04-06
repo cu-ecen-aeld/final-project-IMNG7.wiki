@@ -6,7 +6,9 @@ MQTT mosquitto package
 
 # Hardware Platform
 2 - Beaglebone Black Rev C 
+
 2 - ESP8266 WiFi Modules for providing wireless connectivity to beaglebone black 
+
 1 - Raspberry Pi 3 Model B
 
 Linux on beaglebone black using Yocto
