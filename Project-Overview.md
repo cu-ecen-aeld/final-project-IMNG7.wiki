@@ -16,7 +16,8 @@ The camera modules will perform a basic analysis to keep a count of the number p
 # Open Source Projects
 ### 1. OpenCV: (Open Source Computer Vision Library) 
 OpenCV is an open source computer vision and machine learning software library. OpenCV was built to provide a common infrastructure for computer vision applications and to accelerate the use of machine perception in the commercial products. 
-Projects Used:
+
+More Projects Used:
 ### 2. People Counter by Adrian Rosebrock
 Tutorial on how to build a “people counter” with OpenCV and Python.
 ### 3. OpenCV Object Tracking by Adrian Rosebrock
