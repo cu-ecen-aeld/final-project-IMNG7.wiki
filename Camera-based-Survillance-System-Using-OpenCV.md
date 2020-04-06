@@ -91,20 +91,24 @@ N/A
 
 # Source Organization 
 Raspberry Pi Implementation: https://github.com/cu-ecen-5013/final-project-KaiserS0ze
-
 OpenCV Implementation: https://github.com/cu-ecen-5013/final-project-IMNG7
-
 Yocto Build Implementation: https://github.com/cu-ecen-5013/final-project-GitRaka
 
 # Team Members
 ### 1. Abhijeet Dutt Srivastava
+Raspberry Pi Camera module setup
 ### 2. Nitik Gupta
+Beaglebone Black Camera module setup
 ### 3. Rakesh Kumar
+Beaglebone Black Central device setup
+
 
 # Schedule Link
 https://docs.google.com/spreadsheets/d/1MgjXEPUEizMD8zfmKkx3sHEwaQFe916a8KPVCIVpAyI/edit#gid=0
 
 # Student Issues
+Remote interaction issues due to Covid-19
+
 # Project Goals and Motivation
 Our project is a camera based surveillance system. 
 
