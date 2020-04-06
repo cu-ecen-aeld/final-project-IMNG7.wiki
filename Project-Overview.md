@@ -59,7 +59,7 @@ The following are the important aspects of the course curriculum that would be l
 They are broadly divided into the following categories:
 # 1. Embedded System Custom Image Generation
 # 2. File operations
-# 3. Multithreading and Synchronisation
+# 3. Multi-threading and Synchronization
 # 4. Version Control
 
 
@@ -70,36 +70,25 @@ The task was accomplished mainly by two approaches:
 -> Buildroot based image generation
 -> Yocto based image generation.
 
-The Buildroot image generation process basically focusses on simplicity. The core Buildroot tool is kept small and makes it easy to use and understand
-The image that is created is minimal and thus building/developing a system is faster in this approach. The output from this approach is a root filesystem
-image. There is a root filesystem layout that can be applied to the generated image and the required tree could be obtained.
+The Buildroot image generation process basically focuses on simplicity. The core Buildroot tool is kept small and makes it easy to use and understand. The image that is created is minimal and thus building/developing a system is faster in this approach. The output from this approach is a root file-system image. There is a root file-system layout that can be applied to the generated image and the required tree could be obtained.
 
-The Yocto image generation process basically is a layered approach. Yocto tries to be versatile and support a wide range of embedded systems. One could
-specify the recipes that specify what software to be built. The layers specify what recipes could be used to in turn indicate what features could be added
-to the yocto image generated. The main advantage of using Yocto is that, it supports a wide variety of images that could be used, thus providing more options.
+The Yocto image generation process basically is a layered approach. Yocto tries to be versatile and support a wide range of embedded systems. One could specify the recipes that specify what software to be built. The layers specify what recipes could be used to in turn indicate what features could be added to the Yocto image generated. The main advantage of using Yocto is that, it supports a wide variety of images that could be used, thus providing more options.
 
 
 
 ## File Operations:
 
-The driver level file operations is another important skill gained during the curriculum. File creation and operations on them with different file 
-permissions is an important aspect on the driver level. Socket as well as client implementation is another important experience gained that we would be
-incorporating during our project development.
+The driver level file operations is another important skill gained during the curriculum. File creation and operations on them with different file permissions is an important aspect on the driver level. Socket as well as client implementation is another important experience gained that we would be incorporating during our project development.
 
 
-## Multithreading and Synchronization:
+## Multi-threading and Synchronization:
 
-This is a very important fundamental that one must have in their skill-set if one wishes to provide simultaneous execution of two or more parts of the program
-(threads) to maximize utilize CPU time. The multi-threading approach could well be used in our project for communication of feeds from different camera modules.
-This is a very important case when the synchronization needs to be done to maintain seamless operation and avoid data/resource race scenarios and corruption. Features like time-stamping, signalling mechanism and interrupt features could be added on to the camera image's fingerprint information.
+This is a very important fundamental that one must have in their skill-set if one wishes to provide simultaneous execution of two or more parts of the program (threads) to maximize utilize CPU time. The multi-threading approach could well be used in our project for communication of feeds from different camera modules.This is a very important case when the synchronization needs to be done to maintain seamless operation and avoid data/resource race scenarios and corruption. Features like time-stamping, signalling mechanism and interrupt features could be added on to the camera image's fingerprint information.
 
 
 ## Version Control:
 
-Version control is a very important tool, that every professional must utilise to manage changes and configurations of a project/product development.
-Git version control is a very important open source tool used by professionals/corporations worldwide. It allows to check files for modifications and keeping track 
-for the contributions by individuals. It also allows one to revert to a previous stage of development in scenarios when a recent contribution leads to an 
-undesired outcome. One could use this tool to extend the development to professionals/client for multiple purposes.
+Version control is a very important tool, that every professional must utilize to manage changes and configurations of a project/product development.Git version control is a very important open source tool used by professionals/corporations worldwide. It allows to check files for modifications and keeping track for the contributions by individuals. It also allows one to revert to a previous stage of development in scenarios when a recent contribution leads to an undesired outcome. One could use this tool to extend the development to professionals/client for multiple purposes.
 
 # New Content
 
