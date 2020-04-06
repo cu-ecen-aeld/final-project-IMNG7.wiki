@@ -53,6 +53,55 @@ Some of the components used in this project will be implemeted to help in the pe
 
 ### Note: Further references will be added as the project progresses. 
 # Previous Content
+Previous Content:
+
+The following are the important aspects of the course curriculum that would be leveraged for our project development.
+
+They are broadly divided into the following categories:
+1. Embedded System Custom Image Generation
+2. File operations
+3. Multithreading and Synchronisation
+4. Version Control
+
+
+Embedded System Custom Image Generation:
+
+Custom Linux-Based Embedded Image generation was a very important knowledge gained during the course of the curriculum.
+The task was accomplished mainly by two approaches:
+-> Buildroot based image generation
+-> Yocto based image generation.
+
+The Buildroot image generation process basically focusses on simplicity. The core Buildroot tool is kept small and makes it easy to use and understand
+The image that is created is minimal and thus building/developing a system is faster in this approach. The output from this approach is a root filesystem
+image. There is a root filesystem layout that can be applied to the generated image and the required tree could be obtained.
+
+The Yocto image generation process basically is a layered approach. Yocto tries to be versatile and support a wide range of embedded systems. One could
+specify the recipes that specify what software to be built. The layers specify what recipes could be used to in turn indicate what features could be added
+to the yocto image generated. The main advantage of using Yocto is that, it supports a wide variety of images that could be used, thus providing more options.
+
+
+
+File Operations:
+
+The driver level file operations is another important skill gained during the curriculum. File creation and operations on them with different file 
+permissions is an important aspect on the driver level. Socket as well as client implementation is another important experience gained that we would be
+incorporating during our project development.
+
+
+Mulithreading and Synchronisation:
+
+This is a very important fundamental that one must have in their skill-set if one wishes to provide simultaneous execution of two or more parts of the program
+(threads) to maximize utilize CPU time. The multithreading approach could well be used in our project for communication of feeds from different camera modules.
+This is a very important case when the synchronisation needs to be done to maintain seamless operation and avoid data/resource race scenarios and corruption.
+
+
+Version Control:
+
+Version control is a very important tool, that every professional must utilise to manage changes and configurations of a project/product development.
+Git version control is a very important open source tool used by professionals/corporations worldwide. It allows to check files for modifications and keeping track 
+for the contributions by individuals. It also allows one to revert to a previous stage of development in scenarios when a recent contribution leads to an 
+undesired outcome. One could use this tool to extend the development to professionals/client for multiple purposes.
+
 # New Content
 
 ### Camera Interface: 
