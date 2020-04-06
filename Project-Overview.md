@@ -1,17 +1,32 @@
 # Overview
-
-# Hardware Platform
-
-##Motivation: 
+## Motivation: 
 To build a custom linux distribution for a beagle bone black (Version) and Raspberry Pi (Version) and develop an application which makes use of features offered by an embedded OS. 
+To utilise new software which we have not used beforewhich are,
 
-##Project Description and Goals
-Our project is a camera based surveilence system. 
+OpenCV library 
+MQTT mosquitto package
 
-In this project we will have two camera modules(nodes) which use OpenCV to identify when a person approaches the camera.
+## Project Description and Goals
+Our project is a camera based surveillance system. 
 
-The camera modules will perform a basic analysis to keep a count of the number people who have entered or exited a room. The nodes will capture images whenever a person is identified.            
-  
+In this project we will have,
+
+Two camera modules(nodes) which use OpenCV to identify when a person approaches the camera.
+One central device (Hub) which acts as the command centre and stores all of the data sent by the nodes.
+
+The nodes will perform a basic analysis to keep a count of the number people who have entered or exited a room. 
+The nodes will capture images whenever a person is identified.
+The images along with a timestamp will be stored in local memory.
+The images and analysis will be periodically published to a central device (Hub)
+
+The hub will have the main storage of the network to store all of the data sent by the nodes. 
+
+The network will be MQTT based to utilise publish/subscribe model.
+
+Publish/Subscribe Model   
+The nodes will act as publisher and will be associated with a topic. The hub will act as a subscriber and will have the ability to subscribe from any topic at any point at which time the nodes will have to send any data in their respective local storage.
+    
+# Hardware Platform
 
 # Open Source Projects
 ### 1. OpenCV: (Open Source Computer Vision Library) 
