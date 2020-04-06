@@ -1,5 +1,8 @@
 *FINAL PROJECT SCHEDULE*
 
+[[https://docs.google.com/spreadsheets/d/1MgjXEPUEizMD8zfmKkx3sHEwaQFe916a8KPVCIVpAyI/edit#gid=0][Click For Google Sheet Schedule]]
+
+
 | Task Description | 5-Apr | 6-Apr | 8-Apr | 10-Apr | 12-Apr | 15-April | 17-April | 19-April | 22-April | 24-April | 26-April | 27-April | 28-April | 29-April |	
 | *Abhijeet Dutt Srivastava* |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
 | Camera Interfacing | |  | *Baseline* |  |  |  |  |  |  |  |  |  |  |  |  
@@ -23,8 +26,6 @@
 | Data Subscribing | |  |  |  |  |  |  |  |  | *Baseline* |  |  |  |  | 
 | TimeStamp | |  |  |  |  |  |  |  |  |  | *Baseline* |  |  |  | 
 
-
-[[https://docs.google.com/spreadsheets/d/1MgjXEPUEizMD8zfmKkx3sHEwaQFe916a8KPVCIVpAyI/edit#gid=0][Click For Google Sheet Schedule]]
 
 *Definition of Done*
 | *Task* | *Status* | *Definition* |
