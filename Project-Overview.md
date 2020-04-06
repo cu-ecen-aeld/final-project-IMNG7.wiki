@@ -57,13 +57,13 @@ Some of the components used in this project will be implemeted to help in the pe
 The following are the important aspects of the course curriculum that would be leveraged for our project development.
 
 They are broadly divided into the following categories:
-##1. Embedded System Custom Image Generation
-##2. File operations
-##3. Multithreading and Synchronisation
-##4. Version Control
+## 1. Embedded System Custom Image Generation
+## 2. File operations
+## 3. Multithreading and Synchronisation
+## 4. Version Control
 
 
-##Embedded System Custom Image Generation:
+## Embedded System Custom Image Generation:
 
 Custom Linux-Based Embedded Image generation was a very important knowledge gained during the course of the curriculum.
 The task was accomplished mainly by two approaches:
@@ -80,21 +80,21 @@ to the yocto image generated. The main advantage of using Yocto is that, it supp
 
 
 
-##File Operations:
+## File Operations:
 
 The driver level file operations is another important skill gained during the curriculum. File creation and operations on them with different file 
 permissions is an important aspect on the driver level. Socket as well as client implementation is another important experience gained that we would be
 incorporating during our project development.
 
 
-##Multithreading and Synchronization:
+## Multithreading and Synchronization:
 
 This is a very important fundamental that one must have in their skill-set if one wishes to provide simultaneous execution of two or more parts of the program
 (threads) to maximize utilize CPU time. The multi-threading approach could well be used in our project for communication of feeds from different camera modules.
 This is a very important case when the synchronization needs to be done to maintain seamless operation and avoid data/resource race scenarios and corruption. Features like time-stamping, signalling mechanism and interrupt features could be added on to the camera image's fingerprint information.
 
 
-##Version Control:
+## Version Control:
 
 Version control is a very important tool, that every professional must utilise to manage changes and configurations of a project/product development.
 Git version control is a very important open source tool used by professionals/corporations worldwide. It allows to check files for modifications and keeping track 
