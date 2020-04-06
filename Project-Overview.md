@@ -1,31 +1,9 @@
 # Overview
-## Motivation: 
 To build a custom linux distribution for a beagle bone black (Version) and Raspberry Pi (Version) and develop an application which makes use of features offered by an embedded OS. We want to utilise new software which we have not used before which are:
 OpenCV library 
 Implementing a camera module
 MQTT mosquitto package
 
-
-## Project Description and Goals
-Our project is a camera based surveillance system. 
-
-In this project we will have,
-
-Two camera modules(nodes) which use OpenCV to identify when a person approaches the camera.
-One central device (Hub) which acts as the command centre and stores all of the data sent by the nodes.
-
-The nodes will perform a basic analysis to keep a count of the number people who have entered or exited a room. 
-The nodes will capture images whenever a person is identified.
-The images along with a timestamp will be stored in local memory.
-The images and analysis will be periodically published to a central device (Hub)
-
-The hub will have the main storage of the network to store all of the data sent by the nodes. 
-
-The network will be MQTT based to utilise publish/subscribe model.
-
-Publish/Subscribe Model   
-The nodes will act as publisher and will be associated with a topic. The hub will act as a subscriber and will have the ability to subscribe from any topic at any point at which time the nodes will have to send any data in their respective local storage.
-    
 # Hardware Platform
 2 - Beaglebone Black Rev C 
 2 - ESP8266 WiFi Modules for providing wireless connectivity to beaglebone black 
@@ -105,12 +83,41 @@ Includes Mosquitto Module to initiate a Wireless communication between the clien
 Using the ESP8266 as a wifi module to support the MQTT protocol.
 
 # Shared material
+N/A
+
+### Note: Further references will be added as the project progresses.
+
 # Source Organization 
+Raspberry Pi Implementation: https://github.com/cu-ecen-5013/final-project-KaiserS0ze
+OpenCV Implementation: https://github.com/cu-ecen-5013/final-project-IMNG7
+Yocto Build Implementation: https://github.com/cu-ecen-5013/final-project-GitRaka
+
 # Team Members
 ### 1. Abhijeet Dutt Srivastava
 ### 2. Nitik Gupta
 ### 3. Rakesh Kumar
 
 # Schedule Link
+https://docs.google.com/spreadsheets/d/1MgjXEPUEizMD8zfmKkx3sHEwaQFe916a8KPVCIVpAyI/edit#gid=0
+
 # Student Issues
 # Project Goals and Motivation
+Our project is a camera based surveillance system. 
+
+In this project we will have,
+
+Two camera modules(nodes) which use OpenCV to identify when a person approaches the camera.
+One central device (Hub) which acts as the command centre and stores all of the data sent by the nodes.
+
+The nodes will perform a basic analysis to keep a count of the number people who have entered or exited a room. 
+The nodes will capture images whenever a person is identified.
+The images along with a timestamp will be stored in local memory.
+The images and analysis will be periodically published to a central device (Hub)
+
+The hub will have the main storage of the network to store all of the data sent by the nodes. 
+
+The network will be MQTT based to utilise publish/subscribe model.
+
+Publish/Subscribe Model   
+The nodes will act as publisher and will be associated with a topic. The hub will act as a subscriber and will have the ability to subscribe from any topic at any point at which time the nodes will have to send any data in their respective local storage.
+    
