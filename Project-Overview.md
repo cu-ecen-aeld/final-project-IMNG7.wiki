@@ -51,6 +51,9 @@ New modules would be created that will include the method to interace the camera
 ### MQTT based client-server: 
 Includes Mosquitto Module to initiate a Wireless communication between the clients containing the camera and the central control server.
 
+### Interfacing Beaglebone black with ESP8266:
+Using the ESP8266 as a wifi module to support the MQTT protocol.
+
 # Shared material
 # Source Organization 
 # Team Members
