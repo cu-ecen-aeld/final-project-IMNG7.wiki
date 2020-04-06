@@ -91,7 +91,9 @@ N/A
 
 # Source Organization 
 Raspberry Pi Implementation: https://github.com/cu-ecen-5013/final-project-KaiserS0ze
+
 OpenCV Implementation: https://github.com/cu-ecen-5013/final-project-IMNG7
+
 Yocto Build Implementation: https://github.com/cu-ecen-5013/final-project-GitRaka
 
 # Team Members
