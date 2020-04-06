@@ -42,11 +42,14 @@ Some of the components used in this project will be implemeted to help in the pe
 # Previous Content
 # New Content
 
-### Camera Interface: New modules would be created that will include the method to interace the camera with the Linux Kernel.
+### Camera Interface: 
+New modules would be created that will include the method to interace the camera with the Linux Kernel.
 
-### Image Processing Implementation: .py files will be created to implement image processing content for the camera interface.
+### Image Processing Implementation: 
+.py files will be created to implement image processing content for the camera interface.
 
-### MQTT based client-server: Includes Mosquitto Module to initiate a Wireless communication between the clients containing the camera and the central control server.
+### MQTT based client-server: 
+Includes Mosquitto Module to initiate a Wireless communication between the clients containing the camera and the central control server.
 
 # Shared material
 # Source Organization 
