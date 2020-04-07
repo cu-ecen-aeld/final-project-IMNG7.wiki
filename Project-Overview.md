@@ -1,5 +1,5 @@
 # Overview
-To build a custom linux distribution for a beagle bone black (Version) and Raspberry Pi (Version) and develop an application which makes use of features offered by an embedded OS. We want to utilise new software which we have not used before which are:
+To build a custom linux distribution for a beagle bone black Rev C and Raspberry Pi 3 Model B and develop an application which makes use of features offered by an embedded OS. We want to utilise new software which we have not used before which are:
 OpenCV library 
 Implementing a camera module
 MQTT mosquitto package
