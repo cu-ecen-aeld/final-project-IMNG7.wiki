@@ -45,3 +45,5 @@
 | *Data Subscribing* | ❌  | This stage would be dealing with subscribing the concerned data  over MQTT. | Rakesh | |
 | *Storing Data from Client on primary storage* | ❌   | During this stage of development the focus would be trying to store the acquired data to the central server successfully and do extensive testing for the same. The acquired data from the MQTT would be added to the primary storage for backup. | Rakesh | | 
 | *Timestamping* | ❌  | This issue situation would be concerned with timestamping the concerned images appropriately for appropriate logging required for further data processing. | Rakesh | |
+
+| ABC | :heavy_check_mark: | [Link](https://google.com) | This is a trial | another trial |
