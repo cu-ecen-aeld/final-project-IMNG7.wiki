@@ -29,7 +29,7 @@
 
 *Definition of Done*
 | *Task* | *Status* | *Definition* | Owner | Issue Link |
-| *Raspberry Pi Initialisation* | :heavy_plus_sign:  | Experimentation with Raspberry Pi and understand the requirements for a yocto build on the board | Abhijeet | [[https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/3][Raspberry Pi Setup]|
+| *Raspberry Pi Initialisation* | :heavy_plus_sign:  | Experimentation with Raspberry Pi and understand the requirements for a yocto build on the board | Abhijeet | [[https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/3][Raspberry Pi Setup]]|
 | *Camera Interfacing* | ❌  | Camera works on raspberry pi. Data from the camera can be accessed.Camera should start working when device boots up | Abhijeet | |
 | *Yocto build with OpenCV* | ❌ | OpenCV library is compiled alongside with yocto image. | Abhijeet | |
 | *Local storage integration* | ❌  | Data acquired from camera is stored into a local data unit. | Abhijeet | |
