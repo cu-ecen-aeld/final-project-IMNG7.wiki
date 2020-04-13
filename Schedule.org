@@ -2,31 +2,6 @@
 
 [[https://docs.google.com/spreadsheets/d/1MgjXEPUEizMD8zfmKkx3sHEwaQFe916a8KPVCIVpAyI/edit#gid=0][Click For Google Sheet Schedule]]
 
-
-| Task Description | 5-Apr | 6-Apr | 8-Apr | 10-Apr | 12-Apr | 15-April | 17-April | 19-April | 22-April | 24-April | 26-April | 27-April | 28-April | 29-April |	
-| *Abhijeet Dutt Srivastava* |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
-| Camera Interfacing | |  | *Baseline* |  |  |  |  |  |  |  |  |  |  |  |  
-| Yocto build with OpenCV | |  |  | *Baseline* |  |  |  |  |  |  |  |  |  |  | 
-| Local Storage Integration | |  |  |  |  | *Baseline* |  |  |  |  |  |  |  |  | 
-| Mosquitto Package interfacing | |  |  |  |  |  |  |  |  | *Baseline* |  |  |  |  | 
-| Data Publishing | |  |  |  |  |  |  |  |  |  | *Baseline* |  |  |  | 
-| *Nitik Gupta* | |  |  |  |  |  |  |  |  |  |  |  |  |  | 
-| Beagle Bone Intialization | |  | *Baseline* |  |  |  |  |  |  |  |  |  |  |  | 
-| Video Capturing | |  |  | *Baseline* |  |  |  |  |  |  |  |  |  |  | 
-| Wifi Integration | |  |  |  | *Baseline* | |  |  |  |  |  |  |  |  | 
-| OpenCV Person Recognition | |  |  |  |  |  |  | *Baseline* |  |  |  |  |  |  | 
-| Local Storage Integration | |  |  |  |  |  |  |  | *Baseline* |  |  |  |  |  | 
-| LCD Integration for Image Display | |  |  |  |  |  |  |  |  |  | *Baseline* |  |  |  | 
-| *Rakesh Kumar* | |  |  |  |  |  |  |  |  |  |  |  |  |  | 
-| Beagle Bone Initialization | |  | *Baseline* |  |  |  |  |  |  |  |  |  |  |  | 
-| Yocto Build for BeagleBone | |  |  |  | *Baseline* |  |  |  |  |  |  |  |  |  | 
-| Yocto Build with OpenCV | |  |  |  |  | *Baseline* |  |  |  |  |  |  |  |  | 
-| Yocto Build with Mosquitto | |  |  |  |  |  |  | *Baseline* |  |  |  |  |  |  | 
-| Storing data from Client on primary storage | |  |  |  |  |  |  |  | *Baseline* |  |  |  |  |  | 
-| Data Subscribing | |  |  |  |  |  |  |  |  | *Baseline* |  |  |  |  | 
-| TimeStamp | |  |  |  |  |  |  |  |  |  | *Baseline* |  |  |  | 
-
-
 *Definition of Done*
 | *Task* | *Status* | *Definition* | Owner | Issue Link |
 | *Raspberry Pi Initialisation* | :heavy_plus_sign:  | Experimentation with Raspberry Pi and understand the requirements for a yocto build on the board | Abhijeet | [[https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/3][Raspberry Pi Setup]]|
