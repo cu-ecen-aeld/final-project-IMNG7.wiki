@@ -3,21 +3,21 @@
 [[https://docs.google.com/spreadsheets/d/1MgjXEPUEizMD8zfmKkx3sHEwaQFe916a8KPVCIVpAyI/edit#gid=0][Click For Google Sheet Schedule]]
 
 *Definition of Done*
-| *Task* | *Status* | *Definition* | Owner | Issue Link |
-| *Raspberry Pi Initialisation* | :heavy_plus_sign:  | Experimentation with Raspberry Pi and understand the requirements for a yocto build on the board | Abhijeet | [[https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/3][Raspberry Pi Setup]]|
-| *Camera Interfacing* | ❌  | Camera works on raspberry pi. Data from the camera can be accessed.Camera should start working when device boots up | Abhijeet | |
-| *Yocto build with OpenCV* | ❌ | OpenCV library is compiled alongside with yocto image. | Abhijeet | |
+| *Task* | *Status* | *Definition* | Owner | Issue Link | Github Link |
+| *Raspberry Pi Initialisation* | ✔️  | Initial Yocto Build for Raspberry Pi | Abhijeet | [[https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/3][Raspberry Pi Setup]]| [[https://github.com/cu-ecen-5013/final-project-KaiserS0ze/][Initial Yocto Build]] |
+| *Camera Interfacing* | ❌  | Camera works on raspberry pi. Data from the camera can be accessed.Camera should start working when device boots up | Abhijeet | | |
+| *Yocto build with OpenCV* | :heavy_plus_sign:  | OpenCV library is compiled alongside with yocto image. | Abhijeet | | |
 | *Local storage integration* | ❌  | Data acquired from camera is stored into a local data unit. | Abhijeet | |
-| *Mosquitto Package Integration* | ❌  | Mosquitto package can is build alongside with linux image. | Abhijeet | |
+| *Mosquitto Package Integration* | :heavy_plus_sign:  | Mosquitto package can is build alongside with linux image. | Abhijeet | |
 | *Data Publishing* | ❌  | The camera module is publishing images and data analysis over MQTT | Abhijeet | |
-| *BeagleBone Initialization* | :heavy_plus_sign:  |  The issue to be resolved over here is getting familiarized with the BeagleBone board and trying to get going with the board.The initiaization would involve steps like installing the essential components. | Nitik | |
-| *Video Capturing* | :heavy_plus_sign:  | Capturing images and videos can be logged using the camera module connected to BBB | Nitik | |
+| *BeagleBone Initialization* | ✔️   |  The issue to be resolved over here is getting familiarized with the BeagleBone board and trying to get going with the board.The initiaization would involve steps like installing the essential components. | Nitik |  | |
+| *Video Capturing* | ✔️ | Capturing images and videos can be logged using the camera module connected to BBB | Nitik | | |
 | *WiFi Integration* | ❌ | WiFi module ESP8266 integrated with beaglebone black and basic WiFi is tested | Nitik | |
-| *OpenCV Person Recognition* | :heavy_plus_sign:  | OpenCV code for identifying from third-party tested | Nitik | [[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/2][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/2]] |
-| *Local Storage Integration* | ❌  | OpenCV code for identifying from third-party tested | Nitik | [[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/2][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/2]] |
-| *Beagle Bone Initializing* | :heavy_plus_sign:  | The issue to be resolved over here is getting familiarized with the BeagleBone board and trying to get going with the board. The initiaization would involve steps like installing the essential components and doing the required configuration for getting started with the Buildroot environment setup. | Rakesh | [[https://github.com/cu-ecen-5013/final-project-GitRaka/issues/1][https://github.com/cu-ecen-5013/final-project-GitRaka/issues/1]] |
-| *Buildroot Build for BeagleBone Black* | ❌  | This issue resolving, involves the configuration of the BeagleBone Black for Buildroot image setup. The basic linux image without any add-ons would be loaded on the BeagleBone board and the custom image booted up on it successfully to have a ready system. | Rakesh | |
-| *Buildroot Build with Mosquitto* | ❌  | This issue would be dealing with adding the Client-Server mechanism implemented via the Mosquitto. This would help us to test the implemented server/client feature later-on during the project development. | Rakesh | |
+| *OpenCV Person Recognition* | :heavy_plus_sign:  | OpenCV code for identifying from third-party tested | Nitik | [[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/2][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/2]] | |
+| *Local Storage Integration* | ❌ | OpenCV code for identifying from third-party tested | Nitik | | | 
+| *Beagle Bone Initializing* | ✔️   | The issue to be resolved over here is getting familiarized with the BeagleBone board and trying to get going with the board. The initiaization would involve steps like installing the essential components and doing the required configuration for getting started with the Buildroot environment setup. | Rakesh | [[https://github.com/cu-ecen-5013/final-project-GitRaka/issues/1][https://github.com/cu-ecen-5013/final-project-GitRaka/issues/1]] | | |
+| *Buildroot Build for BeagleBone Black* | ✔️   | This issue resolving, involves the configuration of the BeagleBone Black for Buildroot image setup. The basic linux image without any add-ons would be loaded on the BeagleBone board and the custom image booted up on it successfully to have a ready system. | Rakesh | | |
+| *Buildroot Build with Mosquitto* | ✔️ | This issue would be dealing with adding the Client-Server mechanism implemented via the Mosquitto. This would help us to test the implemented server/client feature later-on during the project development. | Rakesh | | |
 | *Data Subscribing* | ❌  | This stage would be dealing with subscribing the concerned data  over MQTT. | Rakesh | |
-| *Storing Data from Client on primary storage* | ❌   | During this stage of development the focus would be trying to store the acquired data to the central server successfully and do extensive testing for the same. The acquired data from the MQTT would be added to the primary storage for backup. | Rakesh | | 
-| *Timestamping* | ❌  | This issue situation would be concerned with timestamping the concerned images appropriately for appropriate logging required for further data processing. | Rakesh | |
+| *Storing Data from Client on primary storage* | ❌   | During this stage of development the focus would be trying to store the acquired data to the central server successfully and do extensive testing for the same. The acquired data from the MQTT would be added to the primary storage for backup. | Rakesh | | |
+| *Timestamping* | ❌  | This issue situation would be concerned with timestamping the concerned images appropriately for appropriate logging required for further data processing. | Rakesh | | |
