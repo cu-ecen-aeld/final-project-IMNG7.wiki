@@ -100,7 +100,7 @@ Raspberry Pi Camera module setup
 ### 2. Nitik Gupta
 Beaglebone Black Camera module setup
 ### 3. Rakesh Kumar
-Beaglebone Black Central device setup
+Beaglebone Black Central Server device setup
 
 
 # Schedule Link
