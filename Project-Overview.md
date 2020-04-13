@@ -11,7 +11,7 @@ MQTT mosquitto package
 
 1 - Raspberry Pi 3 Model B
 
-Linux on beaglebone black using Yocto
+Linux on beaglebone black using Buildroot
 https://beagleboard.org/p/30847/yocto-on-beaglebone-black-9ae649
 https://jumpnowtek.com/beaglebone/BeagleBone-Systems-with-Yocto.html
 
