@@ -104,6 +104,7 @@ Beaglebone Black Central Server device setup
 
 
 # Schedule Link
+[SCHEDULE](https://github.com/cu-ecen-5013/final-project-IMNG7/wiki/Schedule)
 https://docs.google.com/spreadsheets/d/1MgjXEPUEizMD8zfmKkx3sHEwaQFe916a8KPVCIVpAyI/edit#gid=0
 
 # Student Issues
