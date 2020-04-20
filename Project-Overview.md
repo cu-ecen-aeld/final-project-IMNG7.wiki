@@ -3,6 +3,7 @@ To build a custom linux distribution for a beagle bone black Rev C and Raspberry
 OpenCV library 
 Implementing a camera module
 MQTT mosquitto package
+![Sytem Overview](https://github.com/cu-ecen-5013/final-project-IMNG7/blob/master/New_Project_Overview.jpeg)
 
 # Hardware Platform
 2 - Beaglebone Black Rev C 
