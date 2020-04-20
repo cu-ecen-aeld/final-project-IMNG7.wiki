@@ -14,7 +14,7 @@
 | *Data Publishing* | ❌  | Abhijeet | [[https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/8][https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/8]] | 3 |
 | *BeagleBone Initialization* | ✔️  | Nitik | [[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/3][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/3]] | 1 |
 | *Video Capturing* | ✔️ | Nitik | [[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/4][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/4]] | 1 |
-| * Switch to Virtual Machine for Development* | ✔️ | Nitik | [[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/22][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/22]] | 2 |
+| *Switch to Virtual Machine for Development* | ✔️ | Nitik | [[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/22][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/22]] | 2 |
 | *OpenCV Person Recognition* | ✔️ | Nitik | [[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/2][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/2]] | 2 |
 | *Local Storage Integration* | ✔️ | Nitik | [[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/6][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/6]] | 2 |
 | *ESP8266 secure connect to SSID.* | :heavy_plus_sign: | Nitik | [[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/20][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/20]] | 3 |
