@@ -20,9 +20,9 @@
 | *MQTT publish from the ESP8266.* | :heavy_plus_sign: | Nitik | [[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/21][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/21]] | 3 |
 | *Buildroot Build with OpenCV* | :heavy_plus_sign: | Nitik | [[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/19][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/19]] | 3 |
 | *Beagle Bone Initializing* | ✔️   |  Rakesh | [[https://github.com/cu-ecen-5013/final-project-GitRaka/issues/4][https://github.com/cu-ecen-5013/final-project-GitRaka/issues/4]] | 1 |
-| *Buildroot Build for BeagleBone Black* | ✔️  | Rakesh | [[https://github.com/cu-ecen-5013/final-project-GitRaka/issues/2][https://github.com/cu-ecen-5013/final-project-GitRaka/issues/2]] | 1 |
+| *Buildroot Build for BeagleBone Black* | ✔️ | Rakesh | [[https://github.com/cu-ecen-5013/final-project-GitRaka/issues/2][https://github.com/cu-ecen-5013/final-project-GitRaka/issues/2]] | 1 |
 | *Buildroot Build with Mosquitto* | ✔️ | Rakesh | [[https://github.com/cu-ecen-5013/final-project-GitRaka/issues/3][https://github.com/cu-ecen-5013/final-project-GitRaka/issues/3]] | 1 |
 | *Ethernet Connectivity Incorporation* | :heavy_check_mark: | Rakesh |[[https://github.com/cu-ecen-5013/final-project-GitRaka/issues/8][https://github.com/cu-ecen-5013/final-project-GitRaka/issues/8]] | 2 |
-| *MQTT Data reception over publish and validation* | :heavy_plus_sign:  | Rakesh |[[https://github.com/cu-ecen-5013/final-project-GitRaka/issues/5][https://github.com/cu-ecen-5013/final-project-GitRaka/issues/5]] | 2 |
-| *Storing Data from Client on primary storage* | ❌  | Rakesh | [[https://github.com/cu-ecen-5013/final-project-GitRaka/issues/6][https://github.com/cu-ecen-5013/final-project-GitRaka/issues/6]] | 3 |
-| *Timestamping* | ❌  | Rakesh | [[https://github.com/cu-ecen-5013/final-project-GitRaka/issues/7][https://github.com/cu-ecen-5013/final-project-GitRaka/issues/7]] | 3 |
+| *MQTT Data reception over publish and validation* | :red_circle: | Rakesh |[[https://github.com/cu-ecen-5013/final-project-GitRaka/issues/5][https://github.com/cu-ecen-5013/final-project-GitRaka/issues/5]] | 2 |
+| *Storing Data from Client on primary storage* | ❌ | Rakesh | [[https://github.com/cu-ecen-5013/final-project-GitRaka/issues/6][https://github.com/cu-ecen-5013/final-project-GitRaka/issues/6]] | 3 |
+| *Timestamping* | ❌ | Rakesh | [[https://github.com/cu-ecen-5013/final-project-GitRaka/issues/7][https://github.com/cu-ecen-5013/final-project-GitRaka/issues/7]] | 3 |
