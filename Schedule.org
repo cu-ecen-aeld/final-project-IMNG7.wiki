@@ -5,6 +5,7 @@
 *Definition of Done*
 | *Task* | *Status* | Owner | Issue Link | Github Link | Sprint Assigned |
 | *Raspberry Pi Initialisation* | ✔️  | Abhijeet | [[https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/3][Raspberry Pi Setup]]| [[https://github.com/cu-ecen-5013/final-project-KaiserS0ze/][Initial Yocto Build]] | 1 |
+| WiFi Integartion on Rpi | ✔️ | Abhijeet | [[https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/9][WiFi]] | | 2 |
 | *Camera Interfacing* | :heavy_plus_sign:  | Abhijeet | [[https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/4][https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/4]] |  | 2 |
 | *Yocto build with OpenCV* | ✔️  | Abhijeet | [[https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/5][https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/5]] | [[https://github.com/cu-ecen-5013/final-project-KaiserS0ze][https://github.com/cu-ecen-5013/final-project-KaiserS0ze]]  | 2 |
 | *Local storage integration* | ❌  | Abhijeet | [[https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/7][https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/7]] |  | 2 |
