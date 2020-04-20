@@ -1,8 +1,12 @@
 # Overview
 To build a custom linux distribution for a beagle bone black Rev C and Raspberry Pi 3 Model B and develop an application which makes use of features offered by an embedded OS. We want to utilise new software which we have not used before which are:
-OpenCV library 
-Implementing a camera module
-MQTT mosquitto package
+
+1. OpenCV library
+ 
+2. Implementing a camera module
+
+3. MQTT mosquitto package
+
 ![Sytem Overview](https://github.com/cu-ecen-5013/final-project-IMNG7/blob/master/New_Project_Overview.jpeg)
 
 # Hardware Platform
