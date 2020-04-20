@@ -22,7 +22,7 @@
 | *Beagle Bone Initializing* | ✔️   |  Rakesh | [[https://github.com/cu-ecen-5013/final-project-GitRaka/issues/4][https://github.com/cu-ecen-5013/final-project-GitRaka/issues/4]] | 1 |
 | *Buildroot Build for BeagleBone Black* | ✔️  | Rakesh | [[https://github.com/cu-ecen-5013/final-project-GitRaka/issues/2][https://github.com/cu-ecen-5013/final-project-GitRaka/issues/2]] | 1 |
 | *Buildroot Build with Mosquitto* | ✔️ | Rakesh | [[https://github.com/cu-ecen-5013/final-project-GitRaka/issues/3][https://github.com/cu-ecen-5013/final-project-GitRaka/issues/3]] | 1 |
-| *WiFi Integration* | :heavy_plus_sign: | Rakesh |[[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/5][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/5]] | 2 |
-| *Data Subscribing* | :heavy_plus_sign: | Rakesh |[[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/5][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/5]] | 2 |
+| *Ethernet Connectivity Incorporation* | :heavy_check_mark: | Rakesh |[[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/5][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/5]] | 2 |
+| *MQTT Data reception over publish and validation* | ❌ | Rakesh |[[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/5][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/5]] | 2 |
 | *Storing Data from Client on primary storage* | ❌  | Rakesh | [[https://github.com/cu-ecen-5013/final-project-GitRaka/issues/6][https://github.com/cu-ecen-5013/final-project-GitRaka/issues/6]] | 3 |
 | *Timestamping* | ❌  | Rakesh | [[https://github.com/cu-ecen-5013/final-project-GitRaka/issues/7][https://github.com/cu-ecen-5013/final-project-GitRaka/issues/7]] | 3 |
