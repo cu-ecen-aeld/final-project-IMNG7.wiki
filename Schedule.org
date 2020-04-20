@@ -3,25 +3,25 @@
 [[https://docs.google.com/spreadsheets/d/1MgjXEPUEizMD8zfmKkx3sHEwaQFe916a8KPVCIVpAyI/edit#gid=0][Click For Google Sheet Schedule]]
 
 *Definition of Done*
-| *Task* | *Status* | Owner | Issue Link | Github Link | Sprint Assigned |
-| *Raspberry Pi Initialisation* | ✔️  | Abhijeet | [[https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/3][Raspberry Pi Setup]]| [[https://github.com/cu-ecen-5013/final-project-KaiserS0ze/][Initial Yocto Build]] | 1 |
-| *WiFi Integration on Rpi* | ✔️ | Abhijeet | [[https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/9][WiFi]] | | 2 |
-| *Camera Interfacing* | :heavy_plus_sign:  | Abhijeet | [[https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/4][https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/4]] |  | 2 |
-| *Yocto build with OpenCV* | ✔️  | Abhijeet | [[https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/5][https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/5]] | [[https://github.com/cu-ecen-5013/final-project-KaiserS0ze][https://github.com/cu-ecen-5013/final-project-KaiserS0ze]]  | 2 |
-| *Local storage integration* | ❌  | Abhijeet | [[https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/7][https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/7]] |  | 2 |
-| *Mosquitto Package Integration* | ✔️   | Abhijeet | [[https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/6][https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/6]] |[[https://github.com/cu-ecen-5013/final-project-KaiserS0ze][https://github.com/cu-ecen-5013/final-project-KaiserS0ze]]  | 2 |
-| *Data Publishing* | ❌  | Abhijeet | [[https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/8][https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/8]] |  | 3 |
-| *BeagleBone Initialization* | ✔️  | Nitik | [[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/3][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/3]] | [[https://github.com/cu-ecen-5013/final-project-IMNG7/tree/4533e72854bb7ddc83d7f006db5dde255965d767][https://github.com/cu-ecen-5013/final-project-IMNG7/tree/4533e72854bb7ddc83d7f006db5dde255965d767]] | 1 |
-| *Video Capturing* | ✔️ | Nitik | [[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/4][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/4]] | [[https://github.com/cu-ecen-5013/final-project-IMNG7/tree/a51f31038c65012a4cfd62f45df883da23ca35c4][https://github.com/cu-ecen-5013/final-project-IMNG7/tree/a51f31038c65012a4cfd62f45df883da23ca35c4]] | 1 |
-| *OpenCV Person Recognition* | ✔️ | Nitik | [[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/2][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/2]] | [[https://github.com/cu-ecen-5013/final-project-IMNG7/tree/862281682d2b28baca4d9a10001c27a566cf2079][https://github.com/cu-ecen-5013/final-project-IMNG7/tree/862281682d2b28baca4d9a10001c27a566cf2079]] | 2 |
-| *Local Storage Integration* | ✔️ | Nitik | [[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/6][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/6]]  | [[https://github.com/cu-ecen-5013/final-project-IMNG7/tree/862281682d2b28baca4d9a10001c27a566cf2079][https://github.com/cu-ecen-5013/final-project-IMNG7/tree/862281682d2b28baca4d9a10001c27a566cf2079]] | 2 |
-| *ESP8266 secure connect to SSID.* | :heavy_plus_sign: | Nitik | [[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/20][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/20]]| | 3 |
-| *MQTT publish from the ESP8266.* | :heavy_plus_sign: | Nitik | [[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/21][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/21]] | | 3 |
-| *Buildroot Build with OpenCV* | :heavy_plus_sign: | Nitik | [[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/19][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/19]] | | 3 |
-| *Beagle Bone Initializing* | ✔️   |  Rakesh | [[https://github.com/cu-ecen-5013/final-project-GitRaka/issues/4][https://github.com/cu-ecen-5013/final-project-GitRaka/issues/4]] | [[https://github.com/cu-ecen-5013/final-project-GitRaka][https://github.com/cu-ecen-5013/final-project-GitRaka]] | 1 |
-| *Buildroot Build for BeagleBone Black* | ✔️  | Rakesh | [[https://github.com/cu-ecen-5013/final-project-GitRaka/issues/2][https://github.com/cu-ecen-5013/final-project-GitRaka/issues/2]] | [[https://github.com/cu-ecen-5013/final-project-GitRaka][https://github.com/cu-ecen-5013/final-project-GitRaka]] | 1 |
-| *Buildroot Build with Mosquitto* | ✔️ | Rakesh | [[https://github.com/cu-ecen-5013/final-project-GitRaka/issues/3][https://github.com/cu-ecen-5013/final-project-GitRaka/issues/3]] | [[https://github.com/cu-ecen-5013/final-project-GitRaka][https://github.com/cu-ecen-5013/final-project-GitRaka]] | 1 |
-| *WiFi Integration* | :heavy_plus_sign: | Rakesh |[[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/5][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/5]] | | 2 |
-| *Data Subscribing* | :heavy_plus_sign: | Rakesh |[[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/5][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/5]] | | 2 |
-| *Storing Data from Client on primary storage* | ❌  | Rakesh | [[https://github.com/cu-ecen-5013/final-project-GitRaka/issues/6][https://github.com/cu-ecen-5013/final-project-GitRaka/issues/6]] | | 3 |
-| *Timestamping* | ❌  | Rakesh | [[https://github.com/cu-ecen-5013/final-project-GitRaka/issues/7][https://github.com/cu-ecen-5013/final-project-GitRaka/issues/7]] | | 3 |
+| *Task* | *Status* | Owner | Issue Link | Sprint Assigned |
+| *Raspberry Pi Initialisation* | ✔️  | Abhijeet | [[https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/3][Raspberry Pi Setup]]| 1 |
+| *WiFi Integration on Rpi* | ✔️ | Abhijeet | [[https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/9][WiFi]] | 2 |
+| *Camera Interfacing* | :heavy_plus_sign:  | Abhijeet | [[https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/4][https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/4]] | 2 |
+| *Yocto build with OpenCV* | ✔️  | Abhijeet | [[https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/5][https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/5]] | 2 |
+| *Local storage integration* | ❌  | Abhijeet | [[https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/7][https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/7]] | 2 |
+| *Mosquitto Package Integration* | ✔️   | Abhijeet | [[https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/6][https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/6]] | 2 |
+| *Data Publishing* | ❌  | Abhijeet | [[https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/8][https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/8]] | 3 |
+| *BeagleBone Initialization* | ✔️  | Nitik | [[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/3][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/3]] | 1 |
+| *Video Capturing* | ✔️ | Nitik | [[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/4][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/4]] | 1 |
+| *OpenCV Person Recognition* | ✔️ | Nitik | [[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/2][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/2]] | 2 |
+| *Local Storage Integration* | ✔️ | Nitik | [[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/6][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/6]] | 2 |
+| *ESP8266 secure connect to SSID.* | :heavy_plus_sign: | Nitik | [[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/20][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/20]] | 3 |
+| *MQTT publish from the ESP8266.* | :heavy_plus_sign: | Nitik | [[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/21][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/21]] | 3 |
+| *Buildroot Build with OpenCV* | :heavy_plus_sign: | Nitik | [[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/19][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/19]] | 3 |
+| *Beagle Bone Initializing* | ✔️   |  Rakesh | [[https://github.com/cu-ecen-5013/final-project-GitRaka/issues/4][https://github.com/cu-ecen-5013/final-project-GitRaka/issues/4]] | 1 |
+| *Buildroot Build for BeagleBone Black* | ✔️  | Rakesh | [[https://github.com/cu-ecen-5013/final-project-GitRaka/issues/2][https://github.com/cu-ecen-5013/final-project-GitRaka/issues/2]] | 1 |
+| *Buildroot Build with Mosquitto* | ✔️ | Rakesh | [[https://github.com/cu-ecen-5013/final-project-GitRaka/issues/3][https://github.com/cu-ecen-5013/final-project-GitRaka/issues/3]] | 1 |
+| *WiFi Integration* | :heavy_plus_sign: | Rakesh |[[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/5][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/5]] | 2 |
+| *Data Subscribing* | :heavy_plus_sign: | Rakesh |[[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/5][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/5]] | 2 |
+| *Storing Data from Client on primary storage* | ❌  | Rakesh | [[https://github.com/cu-ecen-5013/final-project-GitRaka/issues/6][https://github.com/cu-ecen-5013/final-project-GitRaka/issues/6]] | 3 |
+| *Timestamping* | ❌  | Rakesh | [[https://github.com/cu-ecen-5013/final-project-GitRaka/issues/7][https://github.com/cu-ecen-5013/final-project-GitRaka/issues/7]] | 3 |
