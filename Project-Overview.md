@@ -95,11 +95,11 @@ N/A
 ### Note: Further references will be added as the project progresses.
 
 # Source Organization 
-Raspberry Pi Implementation: https://github.com/cu-ecen-5013/final-project-KaiserS0ze
+Raspberry Pi Yocto Implementation: https://github.com/cu-ecen-5013/final-project-KaiserS0ze
 
 OpenCV Implementation: https://github.com/cu-ecen-5013/final-project-IMNG7
 
-Yocto Build Implementation: https://github.com/cu-ecen-5013/final-project-GitRaka
+Beaglebone Buildroot Build Implementation: https://github.com/cu-ecen-5013/final-project-GitRaka
 
 # Team Members
 ### 1. Abhijeet Dutt Srivastava
