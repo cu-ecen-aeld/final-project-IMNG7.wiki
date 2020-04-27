@@ -16,9 +16,9 @@
 | *Switch to Virtual Machine for Development* | ✔️ | Nitik | [[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/22][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/22]] | 2 |
 | *OpenCV Person Recognition* | ✔️ | Nitik | [[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/2][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/2]] | 2 |
 | *Local Storage Integration* | ✔️ | Nitik | [[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/6][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/6]] | 2 |
-| *ESP8266 secure connect to SSID.* | :heavy_plus_sign: | Nitik | [[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/20][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/20]] | 3 |
-| *MQTT publish from the ESP8266.* | :heavy_plus_sign: | Nitik | [[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/21][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/21]] | 3 |
-| *Buildroot Build with OpenCV* | :heavy_plus_sign: | Nitik | [[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/19][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/19]] | 3 |
+| *Shift To Debian for BBB image* | ✔️ | Nitik | [[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/23][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/23]] | 3 |
+| *Basic MQTT Publish.* | ✔️ | Nitik | [[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/24][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/24]] | 3 |
+| *Basic People Detection on BeagleBone* | :heavy_plus_sign: | Nitik | [[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/24][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/24]] | 3 |
 | *Beagle Bone Initializing* | ✔️   |  Rakesh | [[https://github.com/cu-ecen-5013/final-project-GitRaka/issues/4][https://github.com/cu-ecen-5013/final-project-GitRaka/issues/4]] | 1 |
 | *Buildroot Build for BeagleBone Black* | ✔️ | Rakesh | [[https://github.com/cu-ecen-5013/final-project-GitRaka/issues/2][https://github.com/cu-ecen-5013/final-project-GitRaka/issues/2]] | 1 |
 | *Buildroot Build with Mosquitto* | ✔️ | Rakesh | [[https://github.com/cu-ecen-5013/final-project-GitRaka/issues/3][https://github.com/cu-ecen-5013/final-project-GitRaka/issues/3]] | 1 |
