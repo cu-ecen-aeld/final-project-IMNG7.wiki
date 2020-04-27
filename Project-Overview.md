@@ -10,7 +10,7 @@ To build a custom linux distribution for a beagle bone black Rev C and Raspberry
 ![Sytem Overview](https://github.com/cu-ecen-5013/final-project-IMNG7/blob/master/New_Project_Overview.jpeg)
 
 # Project Update
-## Update on the recent project status:
+### Update on the recent project status:
 
 Our initial idea was using opencv to count the number of people who enter a room and publish their images over MQTT to a central node. 
 
