@@ -18,7 +18,7 @@
 | *Local Storage Integration* | ✔️ | Nitik | [[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/6][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/6]] | 2 |
 | *Shift To Debian for BBB image* | ✔️ | Nitik | [[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/23][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/23]] | 3 |
 | *Basic MQTT Publish.* | ✔️ | Nitik | [[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/24][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/24]] | 3 |
-| *Basic People Detection on BeagleBone* | :heavy_plus_sign: | Nitik | [[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/24][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/24]] | 3 |
+| *Basic People Detection on BeagleBone* | ✔️ | Nitik | [[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/24][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/24]] | 3 |
 | *Beagle Bone Initializing* | ✔️   |  Rakesh | [[https://github.com/cu-ecen-5013/final-project-GitRaka/issues/4][https://github.com/cu-ecen-5013/final-project-GitRaka/issues/4]] | 1 |
 | *Buildroot Build for BeagleBone Black* | ✔️ | Rakesh | [[https://github.com/cu-ecen-5013/final-project-GitRaka/issues/2][https://github.com/cu-ecen-5013/final-project-GitRaka/issues/2]] | 1 |
 | *Buildroot Build with Mosquitto* | ✔️ | Rakesh | [[https://github.com/cu-ecen-5013/final-project-GitRaka/issues/3][https://github.com/cu-ecen-5013/final-project-GitRaka/issues/3]] | 1 |
