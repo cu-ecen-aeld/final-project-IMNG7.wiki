@@ -22,7 +22,7 @@ Originally, we had planned to execute the OpenCV application on both the camera 
 
 ### Below is the current representation of our project:
 
-
+![New System Overview](https://github.com/cu-ecen-5013/final-project-IMNG7/blob/master/System%20Overview%20updated.jpeg)
 
 # Hardware Platform
 2 - Beaglebone Black Rev C 
