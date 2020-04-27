@@ -9,6 +9,17 @@ To build a custom linux distribution for a beagle bone black Rev C and Raspberry
 
 ![Sytem Overview](https://github.com/cu-ecen-5013/final-project-IMNG7/blob/master/New_Project_Overview.jpeg)
 
+# Project Update
+##Update on the recent project status:
+
+Our initial idea was using opencv to count the number of people who enter a room and publish their images over MQTT to a central node. 
+
+The Central server's main task is to subscribe images over MQTT from the camera nodes and add a timestamp and record the images.
+
+The Central server receives the data in proper format over MQTT subscribe, by employing a script which is provisioned to receive continuous packets of data and store them appropriately to while maintaining the integrity of the image being received. The received image is then suitably renamed using a timestamp after which it is stored in the local memory of the Beaglebone-Black board memory.
+
+Originally, we had planned to execute the OpenCV application on both the camera modules. However we were unable to do so, because of cv2 package dependency issues. Our original OpenCV application used sciPY which proved to have too many dependencies to build in the short duration of time, we switched to another implementation which would detect a person without sciPY, however it too required dnn modules which we were unable to add to our image. We are demonstrating the OpenCV application on debian on the Beaglebone board, while on the Raspberrypi based camera module we have an image being captured and published over MQTT to the central node periodically.
+
 # Hardware Platform
 2 - Beaglebone Black Rev C 
 
