@@ -11,7 +11,7 @@
 | *Yocto build with OpenCV* | ✔️  | Abhijeet | [[https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/5][https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/5]] | 2 |
 | *Local storage integration* | 🔴   | Abhijeet | [[https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/7][https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/7]] | 3 |
 | *Mosquitto Package Integration* | ✔️   | Abhijeet | [[https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/6][https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/6]] | 2 |
-| *Data Publishing* | ❌  | Abhijeet | [[https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/8][https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/8]] | 3 |
+| *Capture image and publish image over MQTT* | ❌  | Abhijeet | [[https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/8][https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/8]] | 3 |
 | *Create layer for adding scripts to Rpi* | ✔️  | Abhijeet | [[https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/11][https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/11]] | 3 | 
 | *BeagleBone Initialization* | ✔️  | Nitik | [[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/3][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/3]] | 1 |
 | *Video Capturing* | ✔️ | Nitik | [[https://github.com/cu-ecen-5013/final-project-IMNG7/issues/4][https://github.com/cu-ecen-5013/final-project-IMNG7/issues/4]] | 1 |
