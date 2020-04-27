@@ -20,6 +20,10 @@ The Central server receives the data in proper format over MQTT subscribe, by em
 
 Originally, we had planned to execute the OpenCV application on both the camera modules. However we were unable to do so, because of cv2 package dependency issues. Our original OpenCV application used sciPY which proved to have too many dependencies to build in the short duration of time, we switched to another implementation which would detect a person without sciPY, however it too required dnn modules which we were unable to add to our image. We are demonstrating the OpenCV application on debian on the Beaglebone board, while on the Raspberrypi based camera module we have an image being captured and published over MQTT to the central node periodically.
 
+### Below is the current representation of our project:
+
+
+
 # Hardware Platform
 2 - Beaglebone Black Rev C 
 
