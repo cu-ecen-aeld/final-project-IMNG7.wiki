@@ -7,7 +7,6 @@
 | *Raspberry Pi Initialisation* | ✔️  | Abhijeet | [[https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/3][Raspberry Pi Setup]]| 1 |
 | *WiFi Integration on Rpi* | ✔️ | Abhijeet | [[https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/9][WiFi]] | 2 |
 | *Camera Interfacing* | ✔️   | Abhijeet | [[https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/4][https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/4]] | 2 |
-| *OpenCV Application Integration* | DROPPED ISSUE | Abhijeet | [[https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/10][https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/10]] | 3 |
 | *Yocto build with OpenCV* | ✔️  | Abhijeet | [[https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/5][https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/5]] | 2 |
 | *Mosquitto Package Integration* | ✔️   | Abhijeet | [[https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/6][https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/6]] | 2 |
 | *Capture image and publish image over MQTT* | :heavy_check_mark:  | Abhijeet | [[https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/12][https://github.com/cu-ecen-5013/final-project-KaiserS0ze/issues/12]] | 3 |
