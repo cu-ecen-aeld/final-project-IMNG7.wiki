@@ -1,1 +1,1 @@
-Welcome to the Camera based Survillance System with OpenCV wiki!
+Welcome to the Camera based Surveillance System with OpenCV wiki!
