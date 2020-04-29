@@ -18,7 +18,7 @@ wpa_supplicant
 wpa_supplicant file needed to be setup to connect to a LAN. I edited the wpa_supplicant in yocto build directory so the Rpi could connect to the LAN after wlan0 was setup
 
 2) Acquiring and adding packages according to the needs of my application was a big issue. There was a learning curve involved as well as I did not understand whether to add the packages as IMAGE_INSTALL_append or CORE_IMAGE_EXTRA_INSTALL. 
-I had trouble adding some packages to the image and had to solve the issue by adding pip package to the yocto image.  
+Python3 imutils was not available in the meta-python layer and this was required to run my python script, to solve this problem I added pip3 to my yocto image, however pip3 requires time to be synchronised which I did by adding the ntp package to yocto.    
 
 3) I had some problems understanding how to add a custom layer to yocto. I had some trouble writing a recipe for adding my image capturing and publishing program.
 
