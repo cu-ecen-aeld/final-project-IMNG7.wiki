@@ -1,7 +1,7 @@
 # Overview
 This page provides an overview of Abhijeet Dutt Srivastava's contribution to the project- camera-based surveillance system.
 *Video Outline*
-Link
+[Abhijeet's Demo Video](https://drive.google.com/open?id=1PFwrT4SPEeMsbHa73y0mGxUhRWdOOVUM)
 This video demonstrates:
 The camera node capturing images periodically and publishing them over MQTT to the central node.
 # Challenges
