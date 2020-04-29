@@ -2,6 +2,8 @@
 This page provides an overview of Rakesh Kumar's contribution to the AESD Final Project Camera-based surveillance system.
 
 # Demo Video Outline
+
+[Click to view the Demo Video](https://drive.google.com/open?id=1SrvMy5rXpyNd6y0HnhTu89mIBbYU5DEl)
 * This video will demonstrate the successful setup of ethernet for the BeagleBone Black and successful connection
   with the outside network through the local network.
 * Successful setup of the MQTT Subscriber and data communication through MQTT publish.
