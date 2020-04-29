@@ -3,8 +3,7 @@ This page provides an overview of Nitik Gupta's contribution to the project- cam
 # Video Outline
 
 This video demonstrates:
-
-
+Opencv based people counter applicatiion running on my beaglebone board. 
 
 # Challenges
 1) Opencv and python were new tools for me and developing an application for people detection was a challenging task.    
