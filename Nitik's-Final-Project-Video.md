@@ -3,6 +3,8 @@ This page provides an overview of Nitik Gupta's contribution to the project- cam
 # Video Outline
 
 This video demonstrates:
+Demo Video Link:
+[Link to Video](https://drive.google.com/file/d/1ZszjjUBBlUQtk3cMjoUdk1ettHDf3ymG/view?usp=sharing)
 Opencv based people counter applicatiion running on my beaglebone board. 
 
 # Challenges
