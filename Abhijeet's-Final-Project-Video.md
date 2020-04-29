@@ -5,7 +5,9 @@ This page provides an overview of Abhijeet Dutt Srivastava's contribution to the
 [Abhijeet's Demo Video](https://drive.google.com/open?id=1PFwrT4SPEeMsbHa73y0mGxUhRWdOOVUM)
 
 This video demonstrates:
-The camera node capturing images periodically and publishing them over MQTT to the central node.
+
+The Raspberry Pi camera node taking pictures periodically using pi-cam and publishing it over MQTT to a laptop running Rakesh's subscriber script.  
+
 # Challenges
 1) One of the problems I faced was bringing up the WiFi on the raspberry pi. The Yocto build for raspberry pi does not naturally bring up WiFi as a part of its build. The reasons for this problem were: 
 Bitbake Target Mismatch
