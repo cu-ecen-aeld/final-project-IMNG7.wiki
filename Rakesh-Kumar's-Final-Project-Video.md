@@ -27,7 +27,7 @@ There were several challenges faced during the course of the project development
   my BeagleBone Black, fortunately/unfortunately my VMware Workspace trial ended and after moving on with VMware 
   player, the issue ceased coming and I could then move ahead with further progress.
 
-* The implementation for receiving the full image over the MQTT Subscriber was another challenge faced but 
+* The implementation for receiving the full image over the MQTT Subscriber [since MQTT has a payload restriction] was another challenge faced but 
   successfully handled.
 
 # Lessons Learned
