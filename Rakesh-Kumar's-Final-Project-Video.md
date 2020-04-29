@@ -12,7 +12,7 @@ This page provides an overview of Rakesh Kumar's contribution to the AESD Final 
 There were several challenges faced during the course of the project development:
 
 * Installing all the required packages and modules to get the ethernet running, along with dhcp and setting up 
-  the interface file to get the ethernet up and running[also even though every thing was done fine, didn't know 
+  the interface file to get the ethernet up and running [also even though every thing was done fine, didn't know 
   that "ifup" command needed to be used to to get the network running.]
 
 * Complications regarding the incorporation of python3, python, pip, pip3 and paho-mqtt libraries and their 
