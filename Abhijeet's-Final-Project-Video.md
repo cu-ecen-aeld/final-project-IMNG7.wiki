@@ -20,11 +20,11 @@ wpa_supplicant file needed to be setup to connect to a LAN. I edited the wpa_sup
 2) Acquiring and adding packages according to the needs of my application was a big issue. There was a learning curve involved as well as I did not understand whether to add the packages as IMAGE_INSTALL_append or CORE_IMAGE_EXTRA_INSTALL. 
 Python3 imutils was not available in the meta-python layer and this was required to run my python script, to solve this problem I added pip3 to my yocto image, however pip3 requires time to be synchronised which I did by adding the ntp package to yocto.    
 
-3) I had some problems understanding how to add a custom layer to yocto. I had some trouble writing a recipe for adding my image capturing and publishing program.
+3) I had to understand how to add a custom layer to yocto. I had some trouble writing a recipe for adding my image capturing and publishing program.
 
 ### Lessons Learned
 
 1) How to add packages. I learned how to locate layers and recipes for my application. I also learned a little too late the use of the command bitbake -s | grep package, using this command I was able to find packages very easily. 
-2) Don't trust posts on pipermail older than a year ago.
-3) Understanding application dependencies should be done as a part of the preliminary research.
-4) Project definition based on new technologies should be simple. 
+2) How to create layers and recipes for yocto
+3) Don't trust posts on pipermail older than a year ago.
+4) Understanding application dependencies should be done as a part of the preliminary research.
