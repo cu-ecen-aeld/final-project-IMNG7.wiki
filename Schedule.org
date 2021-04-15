@@ -27,5 +27,3 @@
 | *Storing Data from Client on primary storage* | ✔️  | Rakesh | [[https://github.com/cu-ecen-5013/final-project-GitRaka/issues/6][https://github.com/cu-ecen-5013/final-project-GitRaka/issues/6]] | 3 |
 | *Timestamping* | ✔️  | Rakesh | [[https://github.com/cu-ecen-5013/final-project-GitRaka/issues/7][https://github.com/cu-ecen-5013/final-project-GitRaka/issues/7]] | 3 |
 
-
-➕ 
